@@ -1,1 +1,5 @@
-Welcome to the octokat.js wiki!
+# Projects that use octokat
+
+Here are some projects that use octokat. If you are writing one, add it to the list!
+
+- "npm packages that depend on octokat":https://www.npmjs.com/browse/depended/octokat
